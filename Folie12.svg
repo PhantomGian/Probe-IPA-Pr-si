@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="68mm" viewBox="0 0 1700 680">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/></marker></defs>
+<rect x="0" y="0" width="1700" height="680" fill="#FFFFFF"/>
+<rect class="box" x="20" y="30" width="190" height="460" rx="12" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="115" y="70" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1F3A5F" text-anchor="middle">Benutzer</text>
+<text class="t" x="115" y="125" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Rollen</text>
+<rect class="box" x="35" y="150" width="160" height="44" rx="10" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="115" y="178" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Global-Admin</text>
+<rect class="box" x="35" y="225" width="160" height="44" rx="10" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="115" y="253" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Tenant-Admin</text>
+<rect class="badge" x="141" y="214" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="165" y="231" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<rect class="box" x="35" y="300" width="160" height="44" rx="10" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="115" y="328" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Tenant-Leser</text>
+<line x1="210" y1="262" x2="298" y2="262" stroke="#1F3A5F" stroke-width="1.5" marker-end="url(#arr)"/>
+<text class="lbl" x="255" y="250" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Browser</text>
+<rect class="box" x="300" y="30" width="290" height="460" rx="12" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="445" y="70" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1F3A5F" text-anchor="middle">Notification-Portal</text>
+<text class="t" x="445" y="98" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Next.js · React</text>
+<text class="t" x="445" y="122" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Relay · Mosaic</text>
+<rect class="box" x="320" y="150" width="250" height="72" rx="8" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="445.0" y="180" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Konfigurations-Ansicht</text>
+<text class="t" x="445.0" y="204" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">anzeigen &amp; bearbeiten</text>
+<rect class="badge" x="516" y="139" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="540" y="156" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<rect class="box" x="320" y="238" width="250" height="72" rx="8" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="445.0" y="268" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Template-Vorschau</text>
+<text class="t" x="445.0" y="292" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">E-Mail · SMS · Push</text>
+<rect class="badge" x="516" y="227" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="540" y="244" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<rect class="box" x="320" y="326" width="250" height="72" rx="8" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="445.0" y="356" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Fehleranzeige</text>
+<text class="t" x="445.0" y="380" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">pro Bereich mit traceId</text>
+<rect class="badge" x="516" y="315" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="540" y="332" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<line x1="590" y1="262" x2="678" y2="262" stroke="#1F3A5F" stroke-width="1.5" marker-end="url(#arr)"/>
+<text class="lbl" x="635" y="230" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Queries &amp;</text>
+<text class="lbl" x="635" y="250" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Mutations</text>
+<rect class="box" x="680" y="30" width="150" height="460" rx="12" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="755" y="70" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1F3A5F" text-anchor="middle">BFF</text>
+<text class="t" x="755" y="98" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Backend for</text>
+<text class="t" x="755" y="122" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Frontend</text>
+<text class="t" x="755" y="190" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Login-Cookie</text>
+<text class="t" x="755" y="214" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">→ Bearer-Token</text>
+<text class="t" x="755" y="300" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Proxy auf</text>
+<text class="t" x="755" y="324" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">/graphql/ui</text>
+<line x1="830" y1="262" x2="918" y2="262" stroke="#1F3A5F" stroke-width="1.5" marker-end="url(#arr)"/>
+<text class="lbl" x="875" y="230" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">mit</text>
+<text class="lbl" x="875" y="250" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Token</text>
+<rect class="box" x="920" y="30" width="360" height="460" rx="12" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="1100" y="70" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1F3A5F" text-anchor="middle">GraphQL-API /graphql/ui</text>
+<text class="t" x="1100" y="98" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">.NET · Hot Chocolate</text>
+<rect class="box" x="940" y="122" width="320" height="70" rx="8" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="1100.0" y="152" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Rolle Tenant-Admin</text>
+<text class="t" x="1100.0" y="176" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">+ zweistufige Rechteprüfung</text>
+<rect class="badge" x="1206" y="111" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="1230" y="128" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<rect class="box" x="940" y="206" width="320" height="70" rx="8" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="1100.0" y="236" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Mutation</text>
+<text class="t" x="1100.0" y="260" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">updateTenantConfiguration</text>
+<rect class="badge" x="1206" y="195" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="1230" y="212" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<rect class="box" x="940" y="290" width="320" height="70" rx="8" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="1100.0" y="320" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Vorschau über</text>
+<text class="t" x="1100.0" y="344" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">IChannelContentRenderer</text>
+<rect class="badge" x="1206" y="279" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="1230" y="296" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<rect class="box" x="940" y="374" width="320" height="70" rx="8" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="1100.0" y="404" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Fehlerfilter + Logging</text>
+<text class="t" x="1100.0" y="428" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">mit traceId, ohne Werte</text>
+<rect class="badge" x="1206" y="363" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="1230" y="380" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<line x1="1280" y1="100" x2="1438" y2="100" stroke="#1F3A5F" stroke-width="1.5" marker-end="url(#arr)"/>
+<text class="lbl" x="1360" y="72" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">lesen /</text>
+<text class="lbl" x="1360" y="92" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">speichern</text>
+<line x1="1280" y1="260" x2="1438" y2="260" stroke="#1F3A5F" stroke-width="1.5" marker-end="url(#arr)"/>
+<text class="lbl" x="1360" y="232" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Templates</text>
+<text class="lbl" x="1360" y="252" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">laden</text>
+<line x1="1280" y1="420" x2="1438" y2="420" stroke="#1F3A5F" stroke-width="1.5" marker-end="url(#arr)"/>
+<text class="lbl" x="1360" y="412" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">InvalidateCache</text>
+<rect class="box" x="1440" y="30" width="240" height="140" rx="12" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="1560" y="72" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1F3A5F" text-anchor="middle">MongoDB</text>
+<text class="t" x="1560" y="104" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Tenants und</text>
+<text class="t" x="1560" y="128" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Konfiguration</text>
+<rect class="box" x="1440" y="190" width="240" height="140" rx="12" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="1560" y="232" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1F3A5F" text-anchor="middle">Azure Blob Storage</text>
+<text class="t" x="1560" y="264" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Templates je Kanal</text>
+<text class="t" x="1560" y="288" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">und Sprache</text>
+<rect class="box" x="1440" y="350" width="240" height="140" rx="12" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="1560" y="380" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1F3A5F" text-anchor="middle">Message-Bus</text>
+<text class="t" x="1560" y="404" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">MassTransit</text>
+<rect class="box" x="1456" y="422" width="208" height="60" rx="8" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="t" x="1548" y="450" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Cache-Invalidierung</text>
+<text class="t" x="1548" y="472" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">an alle Dienste</text>
+<rect class="badge" x="1612" y="411" width="48" height="22" rx="4" fill="#9A6700"/>
+<text class="badgetext" x="1636" y="428" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">NEU</text>
+<rect class="box" x="470" y="550" width="380" height="90" rx="12" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="t" x="660" y="580" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#1F3A5F" text-anchor="middle">Identity Provider</text>
+<text class="t" x="660" y="606" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">Login, Rollen im Token</text>
+<text class="t" x="660" y="630" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="middle">lokal: Nexus Local Sign-In</text>
+<line x1="755" y1="550" x2="755" y2="492" stroke="#1F3A5F" stroke-width="1.5" marker-end="url(#arr)"/>
+<text class="lbl" x="765" y="526" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="start">Login (OIDC)</text>
+<rect class="box" x="920" y="550" width="360" height="90" rx="12" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text class="t" x="1100" y="580" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#6B7280" text-anchor="middle">/graphql · unverändert</text>
+<text class="t" x="1100" y="606" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6B7280" text-anchor="middle">Schnittstelle für andere</text>
+<text class="t" x="1100" y="630" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6B7280" text-anchor="middle">Swiss Life Applikationen</text>
+<line x1="1100" y1="550" x2="1100" y2="490" stroke="#9AA5B1" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text class="lbl" x="1110" y="526" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6B7280" text-anchor="start">gleicher .NET-Dienst</text>
+<rect class="box" x="1440" y="552" width="26" height="22" rx="4" fill="#FFF4D6" stroke="#9A6700" stroke-width="2"/>
+<text class="leg" x="1476" y="570" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="start">Neu in dieser Arbeit</text>
+<rect class="box" x="1440" y="584" width="26" height="22" rx="4" fill="#E8EEF5" stroke="#1F3A5F" stroke-width="1.5"/>
+<text class="leg" x="1476" y="602" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1F3A5F" text-anchor="start">Bestehend</text>
+<rect class="box" x="1440" y="616" width="26" height="22" rx="4" fill="#FFFFFF" stroke="#9AA5B1" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text class="leg" x="1476" y="634" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6B7280" text-anchor="start">Nicht betroffen</text>
+</svg>
